@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="ink">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Avijit Roy — Full Stack Developer & Cybersecurity Enthusiast. Interactive terminal portfolio with ink & retro themes."
+    />
+    <meta name="theme-color" content="#f4efe3" />
+    <title>Avijit Roy | Portfolio</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      (function () {
+        try {
+          var saved = localStorage.getItem("avijit-theme");
+          document.documentElement.setAttribute(
+            "data-theme",
+            saved === "retro" ? "retro" : "ink"
+          );
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "ink");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

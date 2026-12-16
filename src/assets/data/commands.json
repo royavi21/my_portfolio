@@ -1,0 +1,14 @@
+{
+  "ls": "Alias for help — list all commands",
+  "help": "Show all available commands",
+  "skills": "List all skills by category",
+  "projects": "List my projects (with category filters)",
+  "experience": "Work experience",
+  "education": "Academic background and BSc semester results",
+  "about": "About me and my journey",
+  "contact": "My contact information and social links",
+  "theme": "Switch themes: theme ink | theme retro (no arg toggles)",
+  "clear": "Clear the terminal",
+  "cls": "Clear the terminal",
+  "exit": "Minimize the terminal window"
+}
